@@ -7,7 +7,7 @@ pipeline {
       }
     }
 
-    stage('') {
+    stage('listing') {
       steps {
         sh 'ls -la'
       }
